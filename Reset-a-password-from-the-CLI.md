@@ -27,25 +27,25 @@ Before proceeding, ensure you have the following prerequisites:
 4. Retrieve the User: You need to fetch the user with the specified email address. In this case, replace "example@email.com" with the user's actual email address:
 
    ```bash
-$user = App\User::where('email', 'example@email.com')->first();
+   $user = App\User::where('email', 'example@email.com')->first();
    ```
 
 5. Generate a Hashed Password: Laravel stores passwords in a hashed format for security. To generate a new hashed password, you can use the bcrypt() function. Replace "newpassword123" with the desired new password:
 
    ```bash
-$newPassword = bcrypt('newpassword123');
+   $newPassword = bcrypt('newpassword123');
    ```
 
 6. Update the User's Password: Now, you can update the user's password attribute with the new hashed password:
 
     ```bash
-$user->password = $newPassword;
+   $user->password = $newPassword;
    ```
 
 7. Save the User: Save the user's record with the updated password:
 
     ```bash
-$user->save();
+   $user->save();
    ```
 
 8. Exit Tinker: You can now exit the Tinker environment:
