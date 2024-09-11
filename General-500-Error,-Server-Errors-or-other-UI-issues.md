@@ -2,6 +2,7 @@ Sometimes while using the rConfig UI the browser may respond with a 'Server Erro
 
 
 Enable debugging in the .env file
+```bash
 cd /var/www/html/rconfig6/current
 vi .env
 change 
@@ -11,7 +12,7 @@ APP_DEBUG=true
 save the file, then run the clear command
 php artisan rconfig:clear-all
  
-
+```
 Once all of this is completed, hard refresh your browser by typing ctrl+shift+r. Or restart it and login to rConfig again.  The final step is to navigate to the location where you discovered the UI issue or error. Before repeating that error or issue. Open your browsers dev tools. 
 
  
